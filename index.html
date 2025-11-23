@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transportes Cañaveral</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <header class="text-center py-4 bg-white shadow-sm">
+        <h1 class="fw-bold">Transportes Cañaveral</h1>
+        <p class="text-secondary">Sistema de Gestión de Flota y Conductores</p>
+    </header>
+
+    <nav class="text-center mt-3">
+        <button class="btn btn-outline-primary tab-button active" data-section="vehiculos">Vehículos</button>
+        <button class="btn btn-outline-primary tab-button" data-section="conductores">Conductores</button>
+        <button class="btn btn-outline-primary tab-button" data-section="calculadora">Calculadora</button>
+    </nav>
+
+    <main class="container py-5">
+        <!-- Sección Vehículos -->
+        <section id="vehiculos" class="section active">
+            <h2 class="mb-4">Catálogo de Vehículos</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card vehiculo shadow-sm">
+                        <img src="assets/camion1.jpg" class="card-img-top" alt="Camión 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Camión NHR</h5>
+                            <p class="card-text detalle collapse">
+                                <strong>Marca:</strong> Chevrolet<br>
+                                <strong>Modelo:</strong> 2022<br>
+                                <strong>Capacidad:</strong> 10 toneladas<br>
+                                <strong>Placa:</strong> WDP-320
+                            </p>
+                            <button class="btn btn-sm btn-primary toggle-detalle" data-bs-toggle="collapse" data-bs-target=".detalle">Ver más</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card vehiculo shadow-sm">
+                        <img src="assets/camion2.jpg" class="card-img-top" alt="Camión 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Camión HINO 300</h5>
+                            <p class="card-text detalle collapse">
+                                <strong>Marca:</strong> HINO<br>
+                                <strong>Modelo:</strong> 2021<br>
+                                <strong>Capacidad:</strong> 12 toneladas<br>
+                                <strong>Placa:</strong> BQP-015
+                            </p>
+                            <button class="btn btn-sm btn-primary toggle-detalle" data-bs-toggle="collapse" data-bs-target=".detalle">Ver más</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Conductores -->
+        <section id="conductores" class="section">
+            <h2 class="mb-4">Conductores</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card conductor shadow-sm">
+                        <img src="assets/conductor1.jpg" class="card-img-top" alt="Conductor 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Jarol Cañaveral</h5>
+                            <p class="card-text detalle collapse">
+                                <strong>Edad:</strong> 50 años<br>
+                                <strong>Experiencia:</strong> 12 años<br>
+                                <strong>Licencia:</strong> C3<br>
+                                <strong>Teléfono:</strong> 324 572 5711
+                            </p>
+                            <button class="btn btn-sm btn-primary toggle-detalle" data-bs-toggle="collapse" data-bs-target=".detalle">Ver más</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card conductor shadow-sm">
+                        <img src="assets/conductor2.jpg" class="card-img-top" alt="Conductor 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Richard Cañaveral</h5>
+                            <p class="card-text detalle collapse">
+                                <strong>Edad:</strong> 27 años<br>
+                                <strong>Experiencia:</strong> 5 años<br>
+                                <strong>Licencia:</strong> C2<br>
+                                <strong>Teléfono:</strong> 310 532 8064
+                            </p>
+                            <button class="btn btn-sm btn-primary toggle-detalle" data-bs-toggle="collapse" data-bs-target=".detalle">Ver más</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Calculadora -->
+        <section id="calculadora" class="section">
+            <h2 class="mb-4">Calculadora de Costos</h2>
+            <div class="card p-4 shadow-sm">
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label for="distancia" class="form-label">Distancia (km)</label>
+                        <input type="number" id="distancia" class="form-control" placeholder="Ej: 150">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="consumo" class="form-label">Consumo (km/galón)</label>
+                        <input type="number" id="consumo" class="form-control" placeholder="Ej: 30">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="precio" class="form-label">Precio galón ($)</label>
+                        <input type="number" id="precio" class="form-control" placeholder="Ej: 15000">
+                    </div>
+                </div>
+                <button id="btn-calcular" class="btn btn-success mt-3">Calcular</button>
+                <p id="resultado" class="mt-3 fw-bold"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.tab-button {
+    display: block;
+    width: 97%;
+    margin: 10px auto;
+    background-color: #165a7e;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tab-button.active {
+    background-color: #0c7a89;
+}
+
+.section {
+    display: none;
+    padding: 20px;
+}
+
+.section.active {
+    display: block;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 260px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.estado {
+    padding: 3px 8px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 0.9em;
+}
+
+.vigente { background-color: #2e8b57; }
+.por-vencer { background-color: #d4ac0d; color: black; }
+.vencido { background-color: #c0392b; }
+
+#form-calculadora {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 10px;
+}
+
+#btn-calcular {
+    background-color: #0c7a89;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#resultado {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-detalle {
+    margin-top: 10px;
+}
